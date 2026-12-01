@@ -1,0 +1,9 @@
+# Internal assistant session data (never commit)
+.workbuddy/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

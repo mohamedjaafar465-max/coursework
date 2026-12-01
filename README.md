@@ -7,7 +7,7 @@ University coursework repository for web design assignments.
 ```text
 ├── assignment_1/   # PixelHub — gaming e-commerce store (Vue 3 + Vite + Bootstrap 5) + report
 ├── assignment_2/   # Task manager — Vue 3 frontend + Express/SQLite backend
-└── assignment_3/   # (empty — reserved for a future assignment)
+└── final/          # (empty — reserved for the final assignment)
 ```
 
 ## Assignment 1 — PixelHub
