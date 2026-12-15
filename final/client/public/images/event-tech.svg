@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Technology summit audience">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3a8a"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#60a5fa" stop-opacity="0.7"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="400" cy="180" r="230" fill="url(#glow)"/>
+  <g opacity="0.25" stroke="#93c5fd" stroke-width="1">
+    <path d="M0 330h800M0 360h800M0 390h800M0 420h800"/>
+  </g>
+  <path d="M110 90h580v210H110z" fill="#020617" opacity="0.7"/>
+  <rect x="130" y="105" width="540" height="180" rx="8" fill="url(#screen)"/>
+  <text x="400" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#fff">TECH SUMMIT</text>
+  <text x="400" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#bfdbfe">Ideas · Innovation · Impact</text>
+  <g fill="#60a5fa">
+    <rect x="280" y="228" width="34" height="32" rx="3"/><rect x="326" y="214" width="34" height="46" rx="3"/>
+    <rect x="372" y="196" width="34" height="64" rx="3"/><rect x="418" y="220" width="34" height="40" rx="3"/>
+    <rect x="464" y="205" width="34" height="55" rx="3"/>
+  </g>
+  <path d="M0 300h800v150H0z" fill="#020617" opacity="0.55"/>
+  <g fill="#0b1220">
+    <g transform="translate(70 300)"><circle cx="0" cy="0" r="22"/><path d="M-30 80c0-34 13-56 30-56s30 22 30 56z"/></g>
+    <g transform="translate(170 315)"><circle cx="0" cy="0" r="20"/><path d="M-28 75c0-31 12-52 28-52s28 21 28 52z"/></g>
+    <g transform="translate(270 305)"><circle cx="0" cy="0" r="23"/><path d="M-32 82c0-35 14-57 32-57s32 22 32 57z"/></g>
+    <g transform="translate(380 318)"><circle cx="0" cy="0" r="20"/><path d="M-28 72c0-31 12-51 28-51s28 20 28 51z"/></g>
+    <g transform="translate(490 305)"><circle cx="0" cy="0" r="23"/><path d="M-32 82c0-35 14-57 32-57s32 22 32 57z"/></g>
+    <g transform="translate(600 316)"><circle cx="0" cy="0" r="20"/><path d="M-28 74c0-31 12-52 28-52s28 21 28 52z"/></g>
+    <g transform="translate(710 302)"><circle cx="0" cy="0" r="22"/><path d="M-30 80c0-34 13-56 30-56s30 22 30 56z"/></g>
+  </g>
+  <circle cx="120" cy="90" r="5" fill="#fff" opacity="0.8"/><circle cx="680" cy="90" r="5" fill="#fff" opacity="0.8"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Campus music festival">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7c2d12"/><stop offset="0.55" stop-color="#db2777"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <radialGradient id="spot"><stop stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="200" cy="90" r="150" fill="url(#spot)" opacity="0.35"/>
+  <circle cx="600" cy="90" r="150" fill="url(#spot)" opacity="0.35"/>
+  <g stroke="#fde68a" stroke-width="6" opacity="0.6">
+    <path d="M170 20L280 250M630 20L520 250M400 10v230"/>
+  </g>
+  <rect x="250" y="150" width="300" height="130" rx="10" fill="#111827" opacity="0.85"/>
+  <g transform="translate(400 210)" fill="#fff">
+    <circle cx="0" cy="-28" r="22"/>
+    <path d="M-34 60c0-38 15-62 34-62s34 24 34 62z"/>
+    <rect x="-8" y="-4" width="16" height="34" rx="8" fill="#f472b6"/>
+  </g>
+  <g fill="#fda4af" font-family="Arial, sans-serif" font-size="46">
+    <text x="170" y="150">♪</text><text x="620" y="130">♫</text>
+  </g>
+  <path d="M0 280h800v170H0z" fill="#1f0b1f" opacity="0.6"/>
+  <g fill="#12071c">
+    <g transform="translate(80 330)"><circle r="24"/><path d="M-34 90c0-38 15-62 34-62s34 24 34 62z"/></g>
+    <g transform="translate(200 350)"><circle r="22"/><path d="M-31 82c0-35 14-57 31-57s31 22 31 57z"/></g>
+    <g transform="translate(320 335)"><circle r="25"/><path d="M-35 92c0-40 16-64 35-64s35 24 35 64z"/></g>
+    <g transform="translate(480 348)"><circle r="22"/><path d="M-31 84c0-36 14-58 31-58s31 22 31 58z"/></g>
+    <g transform="translate(600 333)"><circle r="25"/><path d="M-35 92c0-40 16-64 35-64s35 24 35 64z"/></g>
+    <g transform="translate(720 352)"><circle r="22"/><path d="M-31 82c0-35 14-57 31-57s31 22 31 57z"/></g>
+  </g>
+  <text x="400" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#fff">SPRING MUSIC FESTIVAL</text>
+</svg>

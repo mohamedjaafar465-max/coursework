@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Wellness and mindfulness session">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#134e4a"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+    <linearGradient id="mat" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fbcfe8"/><stop offset="1" stop-color="#f9a8d4"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="400" cy="180" r="140" fill="#fff" opacity="0.1"/>
+  <circle cx="400" cy="180" r="100" fill="none" stroke="#fff" stroke-width="3" opacity="0.25"/>
+  <g fill="#0f766e" opacity="0.9">
+    <circle cx="100" cy="200" r="60"/><rect x="92" y="220" width="16" height="140" rx="8"/>
+    <circle cx="710" cy="190" r="70"/><rect x="701" y="215" width="18" height="150" rx="8"/>
+  </g>
+  <g transform="translate(400 250)">
+    <path d="M-150 90h300l40 40H-190z" fill="url(#mat)"/>
+    <circle cx="0" cy="0" r="34" fill="#fde68a"/>
+    <path d="M-55 82C-55 40-30 18 0 18s55 22 55 64z" fill="#f472b6"/>
+    <path d="M-50 60c-60-8-92-38-104-82 52 8 88 34 104 82zM50 60c60-8 92-38 104-82-52 8-88 34-104 82z" fill="#f9a8d4"/>
+    <path d="M-40 82c-40 18-60 42-70 78h220c-10-36-30-60-70-78z" fill="#fbcfe8"/>
+  </g>
+  <g fill="#fff" opacity="0.8" font-family="Arial, sans-serif" font-size="18">
+    <text x="70" y="70">Breathe</text><text x="640" y="70">Relax</text>
+  </g>
+  <text x="400" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#fff">WELLNESS SESSION</text>
+</svg>

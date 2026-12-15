@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Hands-on coding workshop">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g fill="#fff" opacity="0.12"><circle cx="90" cy="80" r="90"/><circle cx="720" cy="380" r="120"/></g>
+  <rect x="210" y="96" width="380" height="230" rx="16" fill="#0f172a"/>
+  <rect x="226" y="112" width="348" height="198" rx="8" fill="#1e293b"/>
+  <circle cx="242" cy="128" r="5" fill="#ef4444"/><circle cx="260" cy="128" r="5" fill="#f59e0b"/><circle cx="278" cy="128" r="5" fill="#22c55e"/>
+  <g font-family="monospace" font-size="16">
+    <text x="246" y="168" fill="#7dd3fc">&lt;div class="idea"&gt;</text>
+    <text x="266" y="194" fill="#c4b5fd">buildSomething();</text>
+    <text x="266" y="220" fill="#fde68a">testWithTeam();</text>
+    <text x="246" y="246" fill="#7dd3fc">&lt;/div&gt;</text>
+    <rect x="246" y="264" width="12" height="18" fill="#93c5fd"/>
+  </g>
+  <path d="M160 326h480l70 80H90z" fill="url(#table)"/>
+  <g fill="#fff" opacity="0.92">
+    <g transform="translate(155 225)"><circle cx="0" cy="0" r="30"/><path d="M-44 100c0-45 19-72 44-72s44 27 44 72z"/></g>
+    <g transform="translate(645 225)"><circle cx="0" cy="0" r="30"/><path d="M-44 100c0-45 19-72 44-72s44 27 44 72z"/></g>
+  </g>
+  <g fill="#38bdf8" opacity="0.85">
+    <rect x="90" y="385" width="180" height="12" rx="6"/><rect x="530" y="385" width="180" height="12" rx="6"/>
+  </g>
+  <text x="400" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#fff">Learn by Doing</text>
+</svg>

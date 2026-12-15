@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Modern university campus building">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="0.55" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b1f46" stop-opacity="0.86"/>
+      <stop offset="0.55" stop-color="#0b1f46" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#0b1f46" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="windows" width="34" height="30" patternUnits="userSpaceOnUse">
+      <rect x="5" y="5" width="24" height="18" rx="2" fill="#eff6ff" opacity="0.82"/>
+      <rect x="5" y="5" width="24" height="18" rx="2" fill="none" stroke="#1e40af" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" fill="url(#sky)"/>
+  <circle cx="960" cy="78" r="46" fill="#fff" opacity="0.35"/>
+  <circle cx="960" cy="78" r="26" fill="#fff" opacity="0.65"/>
+  <g fill="#fff" opacity="0.22">
+    <ellipse cx="180" cy="70" rx="95" ry="20"/><ellipse cx="260" cy="62" rx="62" ry="16"/>
+    <ellipse cx="720" cy="50" rx="80" ry="15"/><ellipse cx="790" cy="45" rx="52" ry="12"/>
+  </g>
+  <g>
+    <rect x="470" y="112" width="250" height="220" rx="4" fill="url(#glass)"/>
+    <rect x="470" y="112" width="250" height="220" fill="url(#windows)"/>
+    <rect x="700" y="70" width="300" height="262" rx="4" fill="#bfdbfe"/>
+    <rect x="700" y="70" width="300" height="262" fill="url(#windows)"/>
+    <rect x="980" y="140" width="190" height="192" rx="4" fill="#93c5fd"/>
+    <rect x="980" y="140" width="190" height="192" fill="url(#windows)"/>
+    <path d="M700 70l-42 34h42z" fill="#1e3a8a" opacity="0.35"/>
+  </g>
+  <g fill="#14532d" opacity="0.9">
+    <circle cx="430" cy="270" r="34"/><rect x="424" y="280" width="12" height="52" rx="4"/>
+    <circle cx="1130" cy="268" r="42"/><rect x="1123" y="282" width="14" height="58" rx="4"/>
+    <circle cx="1040" cy="284" r="28"/><rect x="1035" y="292" width="10" height="44" rx="3"/>
+  </g>
+  <rect y="322" width="1200" height="38" fill="#0f2c5c" opacity="0.55"/>
+  <rect width="1200" height="360" fill="url(#shade)"/>
+</svg>
