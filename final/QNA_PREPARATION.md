@@ -333,7 +333,7 @@ export async function store(req, res) {
 **Practical demonstration.** In a terminal run:
 ```bash
 curl http://localhost:5000/api/health
-curl -X POST http://localhost:5000/api/auth/login -H "Content-Type: application/json" -d '{"email":"student@campushub.edu","password":"Student@123"}'
+curl -X POST http://localhost:5000/api/auth/login -H "Content-Type: application/json" -d '{"email":"<student-email>","password":"<student-password>"}'
 ```
 Show the JSON response and status. Then show in DevTools Network how the Vue app calls the same endpoints.
 
@@ -474,7 +474,7 @@ UPDATE users SET email_verified_at = ? WHERE id = ?;
 ## 19. Quick command cheat sheet
 
 ```bash
-cd C:/Users/moham/Desktop/coursework/final
+cd <project-folder>/final
 npm install                 # install all dependencies
 npm run seed:reset          # recreate and seed server/data/campushub.db
 npm run dev                 # start API (5000) and Vue dev server (5173) together
@@ -487,10 +487,7 @@ npm run mail:list           # read verification/reset emails and links
 
 **Demo accounts**
 
-| Role | Email | Password |
-| --- | --- | --- |
-| Student | `student@campushub.edu` | `Student@123` |
-| Admin | `admin@campushub.edu` | `Admin@123` |
+Use the one-click **Student demo** and **Admin demo** buttons on the login page — they fill a seeded account automatically. No credentials are stored in this document.
 
 Seeded accounts are already email-verified. Newly registered accounts start unverified.
 
